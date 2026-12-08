@@ -1,6 +1,6 @@
 cask "soliko" do
-  version "1.0.2"
-  sha256 "def4f4c4fa74c3f5063c64bc6412645383e14ac78b58ab0eee070720c3fe8d9f"
+  version "1.0.3"
+  sha256 "d9e75e0d2fe3d98d7ddf8fdc59dcca4b42ec88e54be36aec42d423b75bff8bdc"
 
   url "https://downloads.soliko.page/soliko-#{version}.dmg"
   name "soliko"
